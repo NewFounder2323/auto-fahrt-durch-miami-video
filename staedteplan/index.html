@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Night Rides Städteplan</title>
+<meta name="claude:search" content="Plan der täglichen Night-Rides-Videos: eine Liste mit Datum und Stadt, dazu ein Neon-Standbild einer Nachtfahrt durch Tokio. Enthält auch die Projektdateien, mit denen die Videos gerendert werden.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Outfit:wght@400;600&display=swap">
+<style>*{box-sizing:border-box;min-width:0}:root{color-scheme:dark}body{margin:0;background:#12062c;color:#f6eeff;font:17px/1.5 Outfit,sans-serif}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1240px;margin:auto}img{width:100%;height:100vh;object-fit:cover;position:sticky;top:0;display:block}
+section{padding:40px 32px}h1{font:400 clamp(36px,6vw,52px)/1.15 Pacifico,cursive;margin:0 0 12px;color:#ff6bb5}p{margin:0 0 24px;max-width:46ch}
+ol{list-style:none;margin:0;padding:0}li{display:flex;justify-content:space-between;gap:16px;padding:11px 12px;border-top:1px solid #3b1f66}li b{font-weight:600}li.now{background:#ff2f92;color:#fff;border-radius:10px;border-color:transparent}time{white-space:nowrap}
+@media(max-width:700px){main{display:block}img{height:46vh;position:static}section{padding:28px 18px}}</style></head>
+<body><main><img src="tokio.jpg" alt="Rotes Cabrio von hinten auf einer nächtlichen Neonstraße in Tokio"><section><h1>Night Rides</h1><p>Jeden Tag drei neue Städte: Auto von hinten, immer geradeaus, 1:02 Minuten, ohne Musik.</p><ol id="l"></ol></section></main>
+<script>{const n=new Date(),h=[n.getFullYear(),String(n.getMonth()+1).padStart(2,'0'),String(n.getDate()).padStart(2,'0')].join('-');fetch('staedte.json').then(r=>r.json()).then(a=>{for(const s of a){const li=document.createElement('li'),b=document.createElement('b'),t=document.createElement('time');b.textContent=s.stadt;t.textContent=s.datum.split('-').reverse().join('.')+(s.zeit?', '+s.zeit+' Uhr':'');if(s.datum===h)li.className='now';li.append(b,t);document.getElementById('l').append(li)}})}</script></body></html>

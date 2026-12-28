@@ -1,0 +1,8 @@
+node_modules/
+out/
+archiv/miami/pbr2/
+archiv/miami/log*
+logo/check.png
+*.mp4
+*.wav
+.env*
