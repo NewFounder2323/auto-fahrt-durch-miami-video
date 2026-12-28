@@ -2,7 +2,7 @@
 
 **Night Rides**: animierte Nachtfahrten durch Städte als Hochkant-Video für TikTok, YouTube Shorts und Instagram Reels.
 Man sieht ein rotes Cabrio von hinten, das immer geradeaus fährt. Rechts stehen Gebäude mit leuchtenden Bannern.
-Jedes Video: 1080x1920, 60 Bilder pro Sekunde, genau 1:02 Minuten, ohne Ton.
+Jedes Video: 1080x1920, 60 Bilder pro Sekunde, genau 1:01 Minuten (die ersten bis 28.12.2026: 1:02), ohne Ton.
 
 ## Ordner
 

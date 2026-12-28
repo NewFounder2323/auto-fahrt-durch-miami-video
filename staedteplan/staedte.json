@@ -12,103 +12,86 @@
  {
   "stadt": "New York",
   "datum": "2026-12-28",
-  "nr": 3,
-  "zeit": "08:41"
+  "nr": 3
  },
  {
   "stadt": "Paris",
   "datum": "2026-12-28",
-  "nr": 4,
-  "zeit": "11:41"
+  "nr": 4
  },
  {
   "stadt": "Las Vegas",
   "datum": "2026-12-28",
-  "nr": 5,
-  "zeit": "14:41"
+  "nr": 5
  },
  {
   "stadt": "London",
   "datum": "2026-12-29",
-  "nr": 6,
-  "zeit": "00:10"
+  "nr": 6
  },
  {
   "stadt": "Berlin",
   "datum": "2026-12-29",
-  "nr": 7,
-  "zeit": "01:10"
+  "nr": 7
  },
  {
   "stadt": "Rio de Janeiro",
   "datum": "2026-12-29",
-  "nr": 8,
-  "zeit": "03:10"
+  "nr": 8
  },
  {
   "stadt": "Singapur",
   "datum": "2026-12-30",
-  "nr": 9,
-  "zeit": "00:10"
+  "nr": 9
  },
  {
   "stadt": "Barcelona",
   "datum": "2026-12-30",
-  "nr": 10,
-  "zeit": "01:10"
+  "nr": 10
  },
  {
   "stadt": "San Francisco",
   "datum": "2026-12-30",
-  "nr": 11,
-  "zeit": "03:10"
+  "nr": 11
  },
  {
   "stadt": "Shanghai",
   "datum": "2026-12-31",
-  "nr": 12,
-  "zeit": "00:10"
+  "nr": 12
  },
  {
   "stadt": "Rom",
   "datum": "2026-12-31",
-  "nr": 13,
-  "zeit": "01:10"
+  "nr": 13
  },
  {
   "stadt": "Sydney",
   "datum": "2026-12-31",
-  "nr": 14,
-  "zeit": "03:10"
+  "nr": 14
  },
  {
   "stadt": "Istanbul",
   "datum": "2027-01-01",
-  "nr": 15,
-  "zeit": "00:10"
+  "nr": 15
  },
  {
   "stadt": "Seoul",
   "datum": "2027-01-01",
-  "nr": 16,
-  "zeit": "01:10"
+  "nr": 16
  },
  {
   "stadt": "Toronto",
   "datum": "2027-01-01",
-  "nr": 17,
-  "zeit": "03:10"
+  "nr": 17
  },
  {
   "stadt": "Wien",
   "datum": "2027-01-02",
-  "nr": 18,
-  "zeit": "00:10"
+  "nr": 18
  },
  {
   "stadt": "Kairo",
   "datum": "2027-01-02",
-  "nr": 19,
-  "zeit": "01:10"
+  "nr": 19
  }
 ]
